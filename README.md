@@ -16,6 +16,12 @@ Each one says that no set exceeds the value and that some set attains it. All us
 Registered in Palomar as [PALOMAR-2026-11-26-000025](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000025)
 (commit `1b031db3`, Lean and Mathlib 4.35.0).
 
+## In the OEIS
+
+[A400317](https://oeis.org/A400317) counts the ways to place `3n` kings on an `n × 5` torus so that every king has at most four
+others among its neighbours. For `n ≥ 3` a set on that torus repeats to a periodic set of `ℤ²` with the same neighbours and the same
+density, so by `δ(4) = 3/5` these are the largest such sets on the torus.
+
 ## What was known
 
 * Elkies ([arXiv:math/9905194](https://arxiv.org/abs/math/9905194)) introduced `δ(n)` and proved `δ(3) = 1/2`, which is the still-Life
