@@ -22,6 +22,10 @@ Registered in Palomar as [PALOMAR-2026-11-26-000025](https://palomar-registry.or
 others among its neighbours. For `n ≥ 3` a set on that torus repeats to a periodic set of `ℤ²` with the same neighbours and the same
 density, so by `δ(4) = 3/5` these are the largest such sets on the torus.
 
+[A101201](https://oeis.org/A101201) is the largest number of kings on an `n × n` torus with each king attacking at most four
+others. The same density gives `a(n) ≤ ⌊3n²/5⌋`, with equality when 5 divides `n`; this bound is now in the entry, together with
+the corrected term `a(12) = 86` (it was 84).
+
 ## What was known
 
 * Elkies ([arXiv:math/9905194](https://arxiv.org/abs/math/9905194)) introduced `δ(n)` and proved `δ(3) = 1/2`, which is the still-Life
