@@ -24,7 +24,7 @@ density, so by `δ(4) = 3/5` these are the largest such sets on the torus.
 
 [A101201](https://oeis.org/A101201) is the largest number of kings on an `n × n` torus with each king attacking at most four
 others. The same density gives `a(n) ≤ ⌊3n²/5⌋`, with equality when 5 divides `n`; this bound is now in the entry, together with
-the corrected term `a(12) = 86` (it was 84).
+the corrected term `a(12) = 86` (it was 84) and the new term `a(13) = 100`, published on 11 December 2026.
 
 ## What was known
 
